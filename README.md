@@ -53,7 +53,7 @@
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/metarevealx/metarevealx.git
+   git clone https://github.com/sabarishmettu/MetaRevealX.git
    cd metarevealx
    ```
 
