@@ -14,6 +14,7 @@
 ## ⚡ Overview
 
 **MetaRevealX** is a client-side cybersecurity utility designed to analyze, modify, and strip hidden file metadata—such as GPS coordinates, camera serials, author identities, software versions, and timestamp fingerprints—without uploading your data to any external server.
+<img width="1292" height="1245" alt="Screenshot 2026-12-07 140728" src="https://github.com/user-attachments/assets/cbd34895-d797-4e87-a93f-856585e6e1aa" />
 
 ---
 
